@@ -1,10 +1,5 @@
 import mysql.connector
 
-import hashlib
-import secrets
-import hmac
-import mysql.connector
-
 mydb = mysql.connector.connect(
     host="127.0.0.1",
     user="root",
